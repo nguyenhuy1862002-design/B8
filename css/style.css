@@ -1,0 +1,171 @@
+:root {
+  /* Khai báo biến dùng chung */
+  --kich-thuoc-chu: 16px;
+  --padding-lr: 24px;
+  --color-white: #ffff;
+  --mau-xanh-la-cay: #309689;
+  --padding-mac-dinh: 20px 24px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Figtree", sans-serif;
+}
+
+/* ==========================================
+1. HEADER
+========================================== */
+#header_page {
+  background-image: url("./../img/header/Hero.png");
+}
+
+#header_page .container {
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  /* padding-left: var(--padding-lr);
+@@ -29,7 +38,7 @@
+  align-items: center;
+}
+
+.logo {
+.header .logo {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+@@ -78,6 +87,7 @@
+  background-color: var(--mau-xanh-la-cay);
+  border: none;
+  font-size: var(--kich-thuoc-chu);
+  cursor: pointer;
+}
+
+.content-header {
+@@ -129,3 +139,127 @@
+.statistic-item .txt-value {
+  padding-left: 12px;
+}
+
+.list-logo {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 40px 0; /* top + bottom: 40px, right + left: 0px*/
+  background-color: black;
+}
+
+/* ==========================================
+2. CONTENT
+========================================== */
+#content_page {
+  padding: 60px 24px;
+}
+
+#content_page #jobs {
+  padding: 0 60px;
+}
+
+#content_page #jobs .jobs-title {
+  padding: 40px 0 60px 0;
+}
+
+#content_page #jobs .jobs-title .title {
+  font-weight: bold;
+  font-size: 50px;
+  text-transform: capitalize;
+  padding-bottom: 40px;
+}
+
+#content_page #jobs .jobs-title .description {
+  display: flex;
+  justify-content: space-between;
+}
+
+#content_page #jobs .jobs-title .more-view a {
+  color: var(--mau-xanh-la-cay);
+}
+
+#content_page #jobs .job-item {
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 3px 8px 0 rgba(48, 150, 137, 0.08);
+  /*
+  Giải thích box-shadow: 0px 3px 8px 0 rgba(48, 150, 137, 0.08);
+  0px: Bóng không bị lệch sang trái hay sang phải. Nó nằm chính giữa vật thể theo chiều ngang. (trục X - Ngang)
+  3px: Bóng được đẩy xuống phía dưới 3 pixel. Nếu đổi thành -3px, bóng sẽ nhảy lên phía trên. (Theo trục Y)
+  8px: Độ nhòe (Blur) Độ mờ viền của bóng. Số 8px giúp rìa bóng mịn và lan tỏa nhẹ nhàng ra xung quanh, thay vì sắc nét như một vệt màu đặc.
+  0: Spreed - Độ rộngL Bóng giữ nguyên kích thước bằng đúng kích thước của vật thể gốc, không bị phình to ra hay thu nhỏ lại
+  rgba(48, 150, 137, 0.08): Mùa dắc và độ trong suốt của bóng
+  */
+}
+
+#content_page #jobs .job-item:not(:last-child) {
+  margin-bottom: 24px;
+}
+
+#content_page #jobs .job-item .time {
+  display: flex;
+  justify-content: space-between;
+}
+
+#content_page #jobs .job-item .time .time-value {
+  padding: 8px;
+  border-radius: 8px;
+  color: var(--mau-xanh-la-cay);
+  background-color: rgba(48, 150, 137, 0.1);
+}
+
+#content_page #jobs .job-item .job-title {
+  display: flex;
+  padding: 20px 0px;
+}
+
+#content_page #jobs .job-item .job-title .title {
+  padding-left: 20px;
+}
+
+#content_page #jobs .job-item .job-title .title .job-name {
+  font-size: 28px;
+  font-weight: bold;
+  padding-bottom: 10px;
+}
+#content_page #jobs .job-item .job-title .title .job-adr {
+  font-size: 16px;
+}
+
+#content_page #jobs .job-item .more-detail {
+  display: flex;
+  justify-content: space-between;
+}
+
+#content_page #jobs .job-item .more-detail .basic {
+  display: flex;
+}
+
+#content_page #jobs .job-item .more-detail .bs-item {
+  display: flex;
+  align-items: center;
+  padding-right: 24px;
+}
+
+#content_page #jobs .job-item .more-detail .bs-item .icon {
+  padding-right: 10px;
+  color: var(--mau-xanh-la-cay);
+}
+
+#content_page #jobs .job-item .more-detail .bs-item .name {
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(108, 117, 125, 1);
+}
+
+#content_page #jobs .job-item .btn-detail button {
+  padding: 14px 20px;
+  border-radius: 8px;
+  background-color: var(--mau-xanh-la-cay);
+  font-size: 16px;
+  font-weight: 600;
+  border-color: unset;
+  color: var(--color-white);
+  border: none;
+  cursor: pointer;
+}
